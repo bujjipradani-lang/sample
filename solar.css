@@ -622,6 +622,72 @@ body {
     line-height: 2.2;
 }
 
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-page {
+    min-height: calc(100vh - 72px);
+    display: grid;
+    place-items: center;
+}
+
+.login-card {
+    width: min(420px, 100%);
+    padding: 34px;
+}
+
+.login-card h1 {
+    margin: 10px 0 8px;
+    font-size: 42px;
+}
+
+.login-card > p {
+    margin: 0 0 24px;
+    color: #a9c8ba;
+}
+
+.login-form {
+    display: grid;
+    gap: 10px;
+}
+
+.login-form label {
+    margin-top: 6px;
+    color: #caffea;
+    font-weight: bold;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid rgba(98, 239, 173, 0.16);
+    border-radius: 10px;
+    background: rgba(6, 20, 15, 0.8);
+    color: white;
+    font: inherit;
+}
+
+.login-form button {
+    margin-top: 12px;
+    border: 0;
+    cursor: pointer;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 14px;
+    color: #a9c8ba;
+    font-size: 14px;
+}
+
+.login-options a {
+    color: #62efad;
+    text-decoration: none;
+}
+
 
 /* =========================
    RESPONSIVE
