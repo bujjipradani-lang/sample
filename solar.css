@@ -446,6 +446,114 @@ body {
 
 
 /* =========================
+   ABOUT PAGE
+========================= */
+
+.topbar {
+    min-height: 72px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: rgba(7, 18, 15, 0.92);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand-icon {
+    color: #54e8a2;
+}
+
+.topbar nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.topbar nav a {
+    color: #c9ddd5;
+    text-decoration: none;
+}
+
+.topbar nav a:hover {
+    color: #54e8a2;
+}
+
+.section {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+
+.about-page {
+    min-height: calc(100vh - 72px);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-copy h1 {
+    max-width: 650px;
+    margin: 12px 0 18px;
+    font-size: 56px;
+    line-height: 1.08;
+}
+
+.about-copy p {
+    max-width: 600px;
+    margin-bottom: 26px;
+    color: #a9c8ba;
+    line-height: 1.7;
+}
+
+.eyebrow {
+    color: #54e8a2;
+    font-weight: bold;
+}
+
+.about-image-card {
+    overflow: hidden;
+    border: 1px solid rgba(98, 239, 173, 0.18);
+    border-radius: 20px;
+}
+
+.about-image-card img {
+    width: 100%;
+    height: 380px;
+    display: block;
+    object-fit: cover;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.about-features article {
+    padding: 24px;
+}
+
+.about-features p {
+    color: #a9c8ba;
+    line-height: 1.6;
+}
+
+
+/* =========================
    RESPONSIVE
 ========================= */
 
@@ -455,6 +563,18 @@ body {
 
         grid-template-columns: 1fr;
 
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
     }
 
     .metric-grid,
@@ -474,7 +594,8 @@ body {
     .metric-grid,
     .sensor-grid,
     .device-grid,
-    .photo-row {
+    .photo-row,
+    .about-features {
 
         grid-template-columns: 1fr;
 
@@ -484,6 +605,20 @@ body {
 
         font-size: 42px;
 
+    }
+
+    .about-copy h1 {
+        font-size: 38px;
+    }
+
+    .topbar nav {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 10px 14px;
+    }
+
+    .about-image-card img {
+        height: 260px;
     }
 
 }
